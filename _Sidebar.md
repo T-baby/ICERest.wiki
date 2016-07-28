@@ -1,6 +1,6 @@
 **中文文档**
 
-- 简介
+- [简介](https://github.com/T-baby/ICEREST/wiki/)
 
 - 致谢
 
