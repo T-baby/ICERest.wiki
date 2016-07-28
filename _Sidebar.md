@@ -4,4 +4,4 @@
 
 - 致谢
 
-- 插件
+- [插件](https://github.com/T-baby/ICEREST/wiki/plugin)
