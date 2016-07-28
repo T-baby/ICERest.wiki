@@ -2,6 +2,6 @@
 
 - [简介](https://github.com/T-baby/ICEREST/wiki/)
 
-- 致谢
+- [致谢](https://github.com/T-baby/ICEREST/wiki/thank)
 
 - [插件](https://github.com/T-baby/ICEREST/wiki/plugin)
