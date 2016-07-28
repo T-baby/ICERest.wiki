@@ -1,6 +1,6 @@
 # ICEREST概述
 
-![](http://i4.piimg.com/1949/82f8e959c1c487b7.png)
+![](http://i4.piimg.com/1949/24901b8c608b92b4.jpg)
 
 ICEREST是一个非常轻量级只有200k左右的RESTful路由框架，通过ICEREST你可以处理url的解析，数据的封装,Json的输出，和传统的方法融合，请求的参数便是方法的参数，方法的返回值便是请求的返回值，原则就是：你会写方法，你就会用。
 
