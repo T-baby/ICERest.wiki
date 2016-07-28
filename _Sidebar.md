@@ -2,13 +2,15 @@
 
 - [简介](https://github.com/T-baby/ICEREST/wiki/)
 
-- [配置](https://github.com/T-baby/ICEREST/wiki/config)
+- [初始化项目](https://github.com/T-baby/ICEREST/wiki/config)
 
 - [路由](https://github.com/T-baby/ICEREST/wiki/route)
 
-- [文件](https://github.com/T-baby/ICEREST/wiki/file)
+- [文件上传与下载](https://github.com/T-baby/ICEREST/wiki/file)
 
 - [拦截](https://github.com/T-baby/ICEREST/wiki/validator)
+
+- [客户端](https://github.com/T-baby/ICEREST/wiki/client)
 
 - [致谢](https://github.com/T-baby/ICEREST/wiki/thank)
 
