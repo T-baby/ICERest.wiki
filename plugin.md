@@ -1,3 +1,22 @@
+**如何开发插件？**
+
+想要为ICEREST非常简单，只需要继承Plugin即可实现start和stop即可。
+
+````java
+public class TestPlugin implements Plugin {
+
+    @Override
+    public boolean start() {
+    }
+
+    @Override
+    public boolean stop() {
+    }
+
+
+}
+````
+
 **MongoPlugin**
 
 - 与MongoDB版本同步，完美支持最新的3.2.6版本.
