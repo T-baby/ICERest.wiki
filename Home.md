@@ -29,3 +29,7 @@ RESTful是一种软件架构风格，设计风格而不是标准，只是提供�
 # 相关文档
 
 中文文档：https://github.com/T-baby/ICEREST/wiki/
+
+开发计划：https://github.com/T-baby/ICEREST/wiki/plan
+
+您可以查阅开发计划为ICEREST贡献，或者将自己的所需到https://github.com/T-baby/ICEREST/issues上提出。
