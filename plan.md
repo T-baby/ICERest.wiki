@@ -22,4 +22,4 @@
 
 - 教学视频
 
-有想要的插件、功能，可以到https://github.com/T-baby/ICEREST/issues提出。
+有想要的插件、功能，可以到https://github.com/T-baby/ICEREST/issues 提出。
