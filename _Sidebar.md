@@ -12,6 +12,9 @@
 
 - [客户端](https://github.com/T-baby/ICEREST/wiki/client)
 
+- [插件](https://github.com/T-baby/ICEREST/wiki/plugin)
+
+- [计划](https://github.com/T-baby/ICEREST/wiki/plan)
+
 - [致谢](https://github.com/T-baby/ICEREST/wiki/thank)
 
-- [插件](https://github.com/T-baby/ICEREST/wiki/plugin)
