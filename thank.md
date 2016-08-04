@@ -8,6 +8,8 @@
 感谢Jetbrains赞助的全系列开发工具，intellij真的很好用呢
 
 
+[Kisso](http://git.oschina.net/juapk/kisso)
+
 
 
 ***
