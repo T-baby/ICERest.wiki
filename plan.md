@@ -10,13 +10,17 @@
 
 - Redis插件
 
-- Motan支持
+- Motan插件
 
 - ZBus插件
 
 - Quartz插件
 
 - Cron4j插件
+
+- C3p0插件
+
+- Druid插件
 
 - 基于ICEREST和MongoPlugin的权限管理
 
