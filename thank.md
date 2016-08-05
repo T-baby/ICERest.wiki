@@ -14,6 +14,11 @@
 
 [JFinal](https://github.com/jfinal/jfinal)
 
+[JFinal-ext](https://github.com/b1412/jfinal-ext)
+
+[JFinal-Zbus](https://git.oschina.net/myaniu/jfinal-zbus)
+
+
 ***
 
 还有感谢支持我的朋友们哦~我就不一一列名字了。(づ￣ 3￣)づ
