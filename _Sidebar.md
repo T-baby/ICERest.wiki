@@ -2,6 +2,8 @@
 
 - [简介](https://github.com/T-baby/ICEREST/wiki/)
 
+- [依赖](https://github.com/T-baby/ICEREST/wiki/dependency)
+
 - [初始化项目](https://github.com/T-baby/ICEREST/wiki/config)
 
 - [路由](https://github.com/T-baby/ICEREST/wiki/route)
@@ -19,4 +21,3 @@
 - [常见问题](https://github.com/T-baby/ICEREST/wiki/help)
 
 - [致谢](https://github.com/T-baby/ICEREST/wiki/thank)
-
