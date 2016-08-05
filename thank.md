@@ -1,3 +1,5 @@
+为了统一所有文件，将文件中的apache协议注释部分删除了，直接写到致谢这。
+
 **[Resty](https://github.com/Dreampie/Resty)**
 
 本项目是基于Resty开发的，感谢Dreampie贡献这儿好的项目。
@@ -10,7 +12,7 @@
 
 [Kisso](http://git.oschina.net/juapk/kisso)
 
-
+[JFinal](https://github.com/jfinal/jfinal)
 
 ***
 
