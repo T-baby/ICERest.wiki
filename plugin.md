@@ -17,6 +17,8 @@ public class TestPlugin implements Plugin {
 }
 ````
 
+***
+
 **MongoPlugin**
 
 - 与MongoDB版本同步，完美支持最新的3.2.6版本.
@@ -29,6 +31,7 @@ public class TestPlugin implements Plugin {
 
 [GitHub](https://github.com/T-baby/MongoDB-Plugin)
 
+***
 
 **Cron4J**
 
@@ -38,6 +41,7 @@ cron4j是一个轻量级的java任务调度工具，可以采用Unix Crontab语�
 
 [使用文档](https://github.com/T-baby/ICEREST-PLUGIN/wiki/Cron4J)
 
+***
 
 **Quartz**
 
@@ -47,6 +51,7 @@ Quartz是一个轻量级的java任务调度工具，可以采用Unix Crontab语�
 
 [使用文档](https://github.com/T-baby/ICEREST-PLUGIN/wiki/Quartz)
 
+***
 
 **C3p0**
 
@@ -56,6 +61,7 @@ C3P0是一个开源的JDBC连接池，它实现了数据源和JNDI绑定，支�
 
 [使用文档](https://github.com/T-baby/ICEREST-PLUGIN/wiki/C3p0)
 
+***
 
 **Redis**
 
@@ -64,6 +70,8 @@ C3P0是一个开源的JDBC连接池，它实现了数据源和JNDI绑定，支�
 在加载[官方插件依赖](https://github.com/T-baby/ICEREST-PLUGIN/wiki)后即可使用。
 
 [使用文档](https://github.com/T-baby/ICEREST-PLUGIN/wiki/Redis)
+
+***
 
 **Zbus**
 
