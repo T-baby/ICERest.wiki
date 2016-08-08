@@ -28,3 +28,47 @@ public class TestPlugin implements Plugin {
 - 支持MongoDB的授权机制（可以使用用户名和密码登录）、支持连接MongoDB副本集、读写分离、安全写入、SSL连接等特性。
 
 [GitHub](https://github.com/T-baby/MongoDB-Plugin)
+
+
+**Cron4J**
+
+cron4j是一个轻量级的java任务调度工具，可以采用Unix Crontab语法来设置任务调度时间。
+
+在加载[官方插件依赖](https://github.com/T-baby/ICEREST-PLUGIN/wiki)后即可使用。
+
+[使用文档](https://github.com/T-baby/ICEREST-PLUGIN/wiki/Cron4J)
+
+
+**Quartz**
+
+Quartz是一个轻量级的java任务调度工具，可以采用Unix Crontab语法来设置任务调度时间。
+
+在加载[官方插件依赖](https://github.com/T-baby/ICEREST-PLUGIN/wiki)后即可使用。
+
+[使用文档](https://github.com/T-baby/ICEREST-PLUGIN/wiki/Quartz)
+
+
+**C3p0**
+
+C3P0是一个开源的JDBC连接池，它实现了数据源和JNDI绑定，支持JDBC3规范和JDBC2的标准扩展。目前使用它的开源项目有Hibernate，Spring等。
+
+在加载[官方插件依赖](https://github.com/T-baby/ICEREST-PLUGIN/wiki)后即可使用。
+
+[使用文档](https://github.com/T-baby/ICEREST-PLUGIN/wiki/C3p0)
+
+
+**Redis**
+
+这个大家都熟悉不用介绍了吧，如果是分布式的redis可以看[分布式redis插件](https://github.com/T-baby/ICEREST-PLUGIN/wiki/Redis-Cluster)
+
+在加载[官方插件依赖](https://github.com/T-baby/ICEREST-PLUGIN/wiki)后即可使用。
+
+[使用文档](https://github.com/T-baby/ICEREST-PLUGIN/wiki/Redis)
+
+**Zbus**
+
+ZBUS = MQ + RPC + PROXY  支持消息队列, 发布订阅, RPC, 代理(TCP/HTTP/DMZ) 亿级消息堆积能力、支持HA高可用 超轻量级,单个Jar包无依赖
+
+在加载[官方插件依赖](https://github.com/T-baby/ICEREST-PLUGIN/wiki)后即可使用。
+
+[使用文档](https://github.com/T-baby/ICEREST-PLUGIN/wiki/Zbus)
