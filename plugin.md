@@ -80,3 +80,13 @@ ZBUS = MQ + RPC + PROXY  支持消息队列, 发布订阅, RPC, 代理(TCP/HTTP/
 在加载[官方插件依赖](https://github.com/T-baby/ICEREST-PLUGIN/wiki)后即可使用。
 
 [使用文档](https://github.com/T-baby/ICEREST-PLUGIN/wiki/Zbus)
+
+
+**Motan**
+
+Motan是一套基于java开发的RPC框架，除了常规的点对点调用外，Motan还提供服务治理功能，包括服务节点的自动发现、摘除、高可用和负载均衡等。Motan具有良好的扩展性，主要模块都提供了多种不同的实现，例如支持多种注册中心，支持多种rpc协议等。
+
+在加载[官方插件依赖](https://github.com/T-baby/ICEREST-PLUGIN/wiki)后即可使用。
+
+[使用文档](https://github.com/T-baby/ICEREST-PLUGIN/wiki/Motan)
+
