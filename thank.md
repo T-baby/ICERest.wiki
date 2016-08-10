@@ -9,6 +9,9 @@
 
 感谢Jetbrains赞助的全系列开发工具，intellij真的很好用呢
 
+[童怡](http://owleye.lofter.com)
+
+感谢童怡同学为ICEREST官网设计的背景图
 
 [Kisso](http://git.oschina.net/juapk/kisso)
 
