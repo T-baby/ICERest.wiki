@@ -47,7 +47,8 @@ public class MyConfig extends Config{
         //通过后缀来返回不同的数据类型  你可以自定义自己的 render，一般无需配置
         //如：public class FreemarkerRender extends Render{}
         //目前支持json，text，file三种输出
-//        constantLoader.addRender("ftl", new FreemarkerRender());
+        //constantLoader.addRender("ftl", new FreemarkerRender());
+        //constantLoader.setDefaultForward("/"); //单页应用会用到，用来跳过对/的拦截
     }
 
     /**
