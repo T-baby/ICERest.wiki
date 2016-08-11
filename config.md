@@ -4,7 +4,7 @@
 <dependency>
       <groupId>com.cybermkd</groupId>
       <artifactId>ICEREST</artifactId>
-      <version>1.0.0</version>
+      <version>1.0.1</version>
 </dependency>
 ````
 
@@ -13,7 +13,7 @@
 ````xml
 <filter>
   <filter-name>IcerestFilter</filter-name>
-  <filter-class>com.cybermkd.route.RestFilter</filter-class>
+  <filter-class>com.cybermkd.route.IceFilter</filter-class>
   <init-param>
     <param-name>exclusions</param-name>
     <!--把不经过过滤的文件或者目录配置在这儿，逗号分割-->
