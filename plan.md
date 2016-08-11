@@ -8,17 +8,17 @@
 
 - 开发案例
 
-- Redis插件（已在ICEREST-PLUGIN 1.0.0 实现，待测试）
+- Redis插件（已在ICEREST-PLUGIN 1.0.0 实现）
 
 - Motan插件
 
-- ZBus插件（已在ICEREST-PLUGIN 1.0.0 实现，待测试）
+- ZBus插件（已在ICEREST-PLUGIN 1.0.0 实现）
 
-- Quartz插件（已在ICEREST-PLUGIN 1.0.0 实现，待测试）
+- Quartz插件（已在ICEREST-PLUGIN 1.0.0 实现）
 
-- Cron4j插件（已在ICEREST-PLUGIN 1.0.0 实现，待测试）
+- Cron4j插件（已在ICEREST-PLUGIN 1.0.0 实现）
 
-- C3p0插件（已在ICEREST-PLUGIN 1.0.0 实现，待测试）
+- C3p0插件（已在ICEREST-PLUGIN 1.0.0 实现）
 
 - Druid插件
 
