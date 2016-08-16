@@ -4,7 +4,7 @@
 <dependency>
       <groupId>com.cybermkd</groupId>
       <artifactId>ICEREST</artifactId>
-      <version>1.0.1</version>
+      <version>1.0.1.2</version>
 </dependency>
 ````
 
