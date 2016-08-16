@@ -18,7 +18,7 @@
 
 - [计划](https://github.com/T-baby/ICEREST/wiki/plan)
 
-- [其它说明](https://github.com/T-baby/ICEREST/wiki/othern)
+- [其它说明](https://github.com/T-baby/ICEREST/wiki/other)
 
 - [常见问题](https://github.com/T-baby/ICEREST/wiki/help)
 
