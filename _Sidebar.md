@@ -21,3 +21,6 @@
 - [常见问题](https://github.com/T-baby/ICEREST/wiki/help)
 
 - [致谢](https://github.com/T-baby/ICEREST/wiki/thank)
+
+- [版本号说明](https://github.com/T-baby/ICEREST/wiki/version-number)
+
