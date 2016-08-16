@@ -6,11 +6,11 @@
 
 - 用main方法的启动方式（已在ICEREST 1.0.1 dev分支中实现）
 
-- 开发案例
+- 开发案例（已在ICEREST 1.0.1 实现）
 
 - Redis插件（已在ICEREST-PLUGIN 1.0.0 实现）
 
-- Motan插件
+- Motan插件（已在ICEREST-PLUGIN 1.0.0 实现）
 
 - ZBus插件（已在ICEREST-PLUGIN 1.0.0 实现）
 
