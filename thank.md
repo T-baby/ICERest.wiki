@@ -21,6 +21,7 @@
 
 [JFinal-Zbus](https://git.oschina.net/myaniu/jfinal-zbus)
 
+[Resty-ext](https://github.com/zhaopengme/Resty-ext)
 
 ***
 
