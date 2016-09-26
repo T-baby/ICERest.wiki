@@ -43,3 +43,13 @@
 # main方法启动
 
 以com.cybermkd.route.ICEREST作为main class，运行参数如 src/main/webapp 8080 / 5
+
+# 异常处理
+
+在application.properties中配置
+
+exceptionHolder=异常拦截类所在的位置
+
+apiPrefix="api" 用于作为api开头的标识
+
+可以参考com.cybermkd.route.holder.DefaultExceptionHolder的实现
